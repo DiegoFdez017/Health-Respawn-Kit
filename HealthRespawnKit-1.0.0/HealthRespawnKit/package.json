@@ -1,0 +1,11 @@
+{
+  "name": "com.diegofdez.health-respawn-kit",
+  "version": "1.0.0",
+  "displayName": "Health & Respawn Kit",
+  "description": "Reusable health, damage, healing, invulnerability and respawn components for Unity 2D/3D projects.",
+  "unity": "2022.3",
+  "author": {
+    "name": "Diego Fernandez",
+    "url": "https://github.com/DiegoFdez017"
+  }
+}
